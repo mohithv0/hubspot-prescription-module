@@ -1,0 +1,81 @@
+[
+  {
+    "default": "<h2>Prescription Services</h2>",
+    "label": "Title",
+    "name": "title",
+    "required": false,
+    "type": "richtext"
+  },
+  {
+    "default": "Browse prescription resources by category.",
+    "label": "Intro Text",
+    "name": "intro_text",
+    "required": false,
+    "type": "text"
+  },
+  {
+    "default": "grid",
+    "label": "Layout Type",
+    "name": "layout_type",
+    "required": false,
+    "type": "choice",
+    "display": "select",
+    "choices": [
+      ["grid", "Grid"],
+      ["flex", "Flex"]
+    ]
+  },
+  {
+    "default": "primary",
+    "label": "CTA Style",
+    "name": "cta_style",
+    "required": false,
+    "type": "choice",
+    "display": "select",
+    "choices": [
+      ["primary", "Primary"],
+      ["secondary", "Secondary"],
+      ["link", "Link"]
+    ]
+  },
+  {
+    "label": "Prescription Cards",
+    "name": "cards",
+    "type": "group",
+    "occurrence": {
+      "default": 3,
+      "min": 1
+    },
+    "children": [
+      {
+        "label": "Category",
+        "name": "category",
+        "type": "text",
+        "default": "refill"
+      },
+      {
+        "label": "Card Title",
+        "name": "card_title",
+        "type": "text",
+        "default": "Auto Refill"
+      },
+      {
+        "label": "Description",
+        "name": "description",
+        "type": "text",
+        "default": "Set up automatic prescription refills."
+      },
+      {
+        "label": "Image",
+        "name": "image",
+        "type": "image"
+      },
+      {
+        "label": "Link",
+        "name": "link",
+        "type": "url"
+      }
+    ]
+  }
+]
+

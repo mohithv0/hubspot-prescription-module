@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Module Title",
+    "name": "module_title",
+    "type": "text",
+    "default": "Prescription Services"
+  }
+]

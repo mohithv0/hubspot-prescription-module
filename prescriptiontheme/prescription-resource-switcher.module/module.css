@@ -1,0 +1,69 @@
+/* ===== Basic spacing ===== */
+.prs-module {
+    padding: 24px;
+  }
+  
+  .prs-module h2 {
+    margin: 0 0 8px;
+  }
+  
+  .prs-module p {
+    margin: 0 0 16px;
+  }
+  
+  /* ===== Filters ===== */
+  .prs-filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  
+  .prs-filters button {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 8px;
+  }
+  
+  .prs-filters button.is-active {
+    border-color: #111;
+    font-weight: 600;
+  }
+  
+  /* ===== Cards layout ===== */
+  .prs-cards.grid {
+    display: grid;
+    grid-template-columns: repeat(var(--prs-cols, 3), 1fr);
+    gap: var(--prs-gap, 16px);
+  }
+  
+  .prs-cards.flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--prs-gap, 16px);
+  }
+  
+  .prs-card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 16px;
+  }
+  
+  /* ===== Image: prevent CLS ===== */
+  .prs-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 12px;
+  }
+  
+  /* ===== Empty state ===== */
+  .prs-empty {
+    margin-top: 16px;
+    padding: 12px;
+    border: 1px dashed #ccc;
+    border-radius: 10px;
+  }

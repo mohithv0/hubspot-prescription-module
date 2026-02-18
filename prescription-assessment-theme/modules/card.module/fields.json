@@ -1,0 +1,54 @@
+{
+  "fields": [
+    {
+      "label": "Module Title",
+      "name": "module_title",
+      "type": "text",
+      "default": "Prescription Services"
+    },
+    {
+      "label": "Cards",
+      "name": "card",
+      "type": "group",
+      "occurrence": {
+        "default": 3,
+        "min": 1,
+        "sorting_label_field": "title"
+      },
+      "children": [
+        {
+          "label": "Category",
+          "name": "category",
+          "type": "text"
+        },
+        {
+          "label": "Title",
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "label": "Description",
+          "name": "description",
+          "type": "textarea"
+        }
+      ],
+      "default": [
+        {
+          "category": "refills",
+          "title": "Auto Refill",
+          "description": "Set up automatic refills."
+        },
+        {
+          "category": "delivery",
+          "title": "Home Delivery",
+          "description": "Get medicines delivered."
+        },
+        {
+          "category": "insurance",
+          "title": "Check Coverage",
+          "description": "See what your plan covers."
+        }
+      ]
+    }
+  ]
+}
